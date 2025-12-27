@@ -8,6 +8,11 @@ class Module extends Model
 {
      protected $fillable = ['course_id','title'];
 
+     public function course()
+    {
+        return $this->belongsTo(Course::class);
+    }
+
     public function contents()
     {
         return $this->hasMany(Content::class);
