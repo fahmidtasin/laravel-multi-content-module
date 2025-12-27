@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Content extends Model
 {
-    protected $fillable = ['type', 'value'];
+    protected $fillable = ['module_id', 'type', 'value'];
 
     public function module()
     {
